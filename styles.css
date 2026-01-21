@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: image(url(../B13-A02-TechWave-main/assets/hero-bg.png));
+}
+nav{
+    background-color: blueviolet ;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+nav.menu{
+    display: flex;
+    list-style-type: none; 
+}
